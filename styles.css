@@ -1,0 +1,154 @@
+:root{
+  --accent: #10307e;
+  --muted: #6b7a90;
+  --bg: #f5f7fb;
+  --card: #ffffff;
+}* {
+ box-sizing: border-box;
+}
+
+body {
+ margin: 0;
+ background: var(--bg);
+ color: #0b2336;
+ font-family: Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial;
+}
+
+.container {
+ max-width: 1100px;
+ margin: 0 auto;
+ padding: 18px;
+}
+
+.site-header {
+ background: linear-gradient(90deg,var(--accent)22%,transparent);
+ padding: 16px 0;
+ border-bottom: 1px solid #e6eefc;
+}
+
+.header-inner {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 16px;
+}
+
+.brand {
+ display: flex;
+ align-items: center;
+ gap: 12px;
+}
+
+.logo {
+ width: 64px;
+ height: 64px;
+ border-radius: 10px;
+ object-fit: cover;
+}
+
+h1 {
+ margin: 0;
+ font-size: 20px;
+}
+
+.league-sub {
+ margin: 0;
+ color: var(--muted);
+ font-size: 13px;
+}
+
+.nav-link {
+ background: transparent;
+ padding: 8px 12px;
+ border-radius: 8px;
+ color: var(--muted);
+ text-decoration: none;
+ border: 1px solid transparent;
+}
+
+.panel {
+ background: var(--card);
+ padding: 16px;
+ border-radius: 12px;
+ box-shadow: 0 8px 30px rgba(16,45,70,.06);
+ margin-top: 16px;
+}
+
+.controls {
+ display: flex;
+ justify-content: flex-end;
+ margin-top: 12px;
+}
+
+select,input,button {
+ padding: 8px;
+ border-radius: 8px;
+ border: 1px solid #e6eefc;
+ background: #fff;
+}
+
+.cards {
+ display: grid;
+ grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+ gap: 12px;
+ margin-top: 10px;
+}
+
+.card {
+ padding: 12px;
+ border-radius: 10px;
+ background: var(--card);
+ border: 1px solid #eef6ff;
+ display: flex;
+ gap: 10px;
+ align-items: center;
+}
+
+.team-thumb {
+ width: 48px;
+ height: 48px;
+ border-radius: 8px;
+ background: #f0f8ff;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ font-weight: 700;
+ color: var(--accent);
+ overflow: hidden;
+}
+
+.table-wrap {
+ overflow: auto;
+ margin-top: 10px;
+}
+
+table {
+ width: 100%;
+ border-collapse: collapse;
+}
+
+th,td {
+ padding: 10px;
+ text-align: left;
+ border-bottom: 1px solid #f1f6fb;
+}
+
+th {
+ background: linear-gradient(180deg,var(--accent), rgb(31, 135, 12));
+ color: #fff;
+ position: sticky;
+ top: 0;
+}
+
+.site-footer {
+ padding: 18px 0;
+ text-align: center;
+ color: var(--muted);
+ margin-top: 20px;
+}
+
+.controls label {
+ display: flex;
+ align-items: center;
+ gap: 8px;
+}

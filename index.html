@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Юные Чемпионы — Турнир</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <img id="league-logo" src="assets/logo.svg" alt="Лого лиги" class="logo">
+      <div>
+        <h1 id="league-name">Юные Чемпионы Лига</h1>
+        <p id="league-sub">Дружба, спорт, развитие</p>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="admin.html" class="nav-link">Админ</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container main">
+  <section class="controls">
+    <label>Категория:
+      <select id="category-select"></select>
+    </label>
+  </section>
+
+  <section class="panel">
+    <h2>Турнирная таблица 2015</h2>
+    <div class="table-wrap">
+      <table id="league-table">
+        <thead>
+          <tr><th>#</th><th>Команда</th><th>И</th><th>В</th><th>Н</th><th>П</th><th>Г+</th><th>Г-</th><th>±</th><th>О</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Результаты</h2>
+    <div id="results-list" class="cards"></div>
+  </section>
+
+  <section class="panel">
+    <h2>Игроки / Статистика</h2>
+    <div id="players-list"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">© <span id="year"></span> Юные Чемпионы Лига</div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
