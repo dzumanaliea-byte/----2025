@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Админ — Юные Чемпионы</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <h1>Админ-панель</h1>
+    </div>
+    <div>
+      <a href="index.html" class="nav-link">Открыть сайт</a>
+    </div>
+  </div>
+</header>
+
+<main class="container main">
+  <section class="panel">
+    <h2>Настройки лиги</h2>
+    <label>Название лиги: <input id="inp-league-name"></label>
+    <label>Загрузить логотип лиги: <input id="inp-logo" type="file" accept="image/*"></label>
+    <label>Цвет акцента: <input id="inp-color" type="color"></label>
+  </section>
+
+  <section class="panel">
+    <h2>Команды</h2>
+    <div id="teams-editor"></div>
+    <button id="btn-add-team">➕ Добавить команду</button>
+  </section>
+
+  <section class="panel">
+    <h2>Результаты</h2>
+    <div id="results-editor"></div>
+    <button id="btn-add-result">➕ Добавить результат</button>
+  </section>
+
+  <section class="panel">
+    <h2>Игроки</h2>
+    <div id="players-editor"></div>
+    <button id="btn-add-player">➕ Добавить игрока</button>
+  </section>
+
+  <section style="margin-top:12px">
+    <button id="btn-save" style="padding:12px 18px;border-radius:8px;background:var(--accent);color:white;border:none;cursor:pointer">💾 Сохранить в сайт</button>
+    <button id="btn-reset" style="padding:12px 18px;border-radius:8px;margin-left:8px">🔄 Сбросить localStorage</button>
+  </section>
+</main>
+
+<script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+{
+  "leagueName": "Юные Чемпионы Лига",
+  "logo": "assets/logo.svg",
+  "categories": [
+    {
+      "id": "u2017-2016",
+      "name": "U2017-2016 (8-9 лет)"
+    },
+    {
+      "id": "u2015",
+      "name": "U2015 (10 лет)"
+    },
+    {
+      "id": "u2014",
+      "name": "U2014 (11 лет)"
+    }
+  ],
+  "teams": [
+    {
+      "id": "t1",
+      "name": "Соколы",
+      "category": "u10",
+      "logo": null
+    },
+    {
+      "id": "t2",
+      "name": "Комета",
+      "category": "u10",
+      "logo": null
+    },
+    {
+      "id": "t3",
+      "name": "Орлята",
+      "category": "u11",
+      "logo": null
+    }
+  ],
+  "players": [
+    {
+      "id": "p1",
+      "name": "Иван Петров",
+      "team": "t1",
+      "category": "u10",
+      "pos": "forward",
+      "goals": 8
+    },
+    {
+      "id": "p2",
+      "name": "Артём Смирнов",
+      "team": "t2",
+      "category": "u10",
+      "pos": "mid",
+      "goals": 4
+    }
+  ],
+  "results": [
+    {
+      "category": "u10",
+      "date": "2025-02-10",
+      "home": "t1",
+      "away": "t2",
+      "score": "3:1"
+    },
+    {
+      "category": "u11",
+      "date": "2025-02-09",
+      "home": "t3",
+      "away": "t1",
+      "score": "2:2"
+    }
+  ]
+}
